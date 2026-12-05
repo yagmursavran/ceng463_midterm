@@ -1,0 +1,10 @@
+\begin{tabular}{llrrr}
+\toprule
+model & best_params & cv_macro_f1_mean & cv_macro_f1_std & refit_time_s \\
+\midrule
+Logistic Regression & {'clf__C': 100, 'clf__class_weight': 'balanced'} & 0.6100 & 0.0089 & 0.0408 \\
+Naive Bayes & {'clf__alpha': 0.5, 'pre__num__bin__n_bins': 5} & 0.6643 & 0.0136 & 0.0244 \\
+k-NN & {'clf__n_neighbors': 3, 'clf__weights': 'uniform'} & 0.6099 & 0.0143 & 0.0306 \\
+Dummy (majority) & strategy=most_frequent & 0.4689 & 0.0000 & 0.0024 \\
+\bottomrule
+\end{tabular}

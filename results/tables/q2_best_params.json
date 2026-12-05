@@ -1,0 +1,48 @@
+{
+  "best_params": {
+    "Logistic Regression": {
+      "clf__C": 100,
+      "clf__class_weight": "balanced"
+    },
+    "Naive Bayes": {
+      "clf__alpha": 0.5,
+      "pre__num__bin__n_bins": 5
+    },
+    "k-NN": {
+      "clf__n_neighbors": 3,
+      "clf__weights": "uniform"
+    }
+  },
+  "cv_macro_f1_per_fold": {
+    "Logistic Regression": [
+      0.5971018455228981,
+      0.6047455824627572,
+      0.6112684996208333,
+      0.6239382990037504,
+      0.6128859237781712
+    ],
+    "Naive Bayes": [
+      0.6652115684828495,
+      0.6660342126888195,
+      0.6494696488607077,
+      0.6880640211461362,
+      0.652495059149177
+    ],
+    "k-NN": [
+      0.6163648230334051,
+      0.6075124772781323,
+      0.6234780714227507,
+      0.6188539792007254,
+      0.5833324234198625
+    ],
+    "Dummy (majority)": [
+      0.4690265486725664,
+      0.4689090506749281,
+      0.4689090506749281,
+      0.4689090506749281,
+      0.4689090506749281
+    ]
+  },
+  "selection_metric": "f1_macro",
+  "cv": "StratifiedKFold(5, shuffle=True, random_state=42) on the train split"
+}

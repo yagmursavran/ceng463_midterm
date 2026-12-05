@@ -1,0 +1,21 @@
+,error_type,age,balance,day,campaign,pdays,previous,prev_contacted,job,marital,education,default,housing,loan,contact,month,poutcome,y_true,y_pred,p_yes
+10185,false negative,46,507,1,1,,0,0,management,divorced,tertiary,no,yes,no,cellular,apr,,1,0,0.217
+16501,false negative,35,860,5,4,,0,0,blue-collar,married,secondary,no,yes,no,,jun,,1,0,0.005
+19221,false negative,38,613,3,1,,0,0,management,married,tertiary,no,no,no,cellular,feb,,1,0,0.308
+15688,false negative,39,48,3,1,,0,0,blue-collar,single,tertiary,no,no,no,cellular,jun,,1,0,0.156
+8061,false negative,38,0,17,2,,0,0,admin.,married,secondary,no,yes,yes,cellular,apr,,1,0,0.022
+10833,false negative,56,1181,28,1,433.0,1,1,technician,married,tertiary,no,no,no,cellular,jan,failure,1,0,0.304
+5003,false negative,47,4189,19,3,,0,0,management,married,,no,yes,no,cellular,nov,,1,0,0.057
+12555,false negative,29,5,3,1,,0,0,blue-collar,married,primary,no,no,no,cellular,jun,,1,0,0.066
+9976,false negative,41,3622,19,4,,0,0,blue-collar,divorced,secondary,no,no,no,,jun,,1,0,0.014
+3796,false negative,28,-123,23,1,,0,0,technician,single,tertiary,no,no,yes,cellular,jul,,1,0,0.087
+722,false positive,30,201,5,7,186.0,13,1,blue-collar,married,primary,no,yes,no,cellular,mar,success,0,1,0.936
+6659,false positive,29,1669,30,1,86.0,1,1,technician,single,tertiary,no,no,no,cellular,apr,success,0,1,0.989
+17726,false positive,51,3844,15,2,215.0,1,1,blue-collar,married,primary,no,no,no,cellular,mar,other,0,1,0.626
+7879,false positive,28,3,14,2,24.0,2,1,management,married,secondary,no,yes,no,cellular,sep,other,0,1,0.731
+13454,false positive,60,1906,2,1,60.0,2,1,retired,married,primary,no,no,no,telephone,jun,other,0,1,0.809
+6727,false positive,59,3552,17,1,123.0,7,1,management,divorced,tertiary,no,yes,no,cellular,nov,other,0,1,0.691
+4658,false positive,65,1176,25,1,50.0,2,1,retired,married,secondary,no,no,no,cellular,sep,failure,0,1,0.953
+4584,false positive,72,0,26,3,191.0,3,1,retired,married,primary,no,no,no,cellular,mar,failure,0,1,0.88
+12804,false positive,52,1295,18,1,123.0,1,1,management,married,tertiary,no,yes,no,cellular,nov,other,0,1,0.512
+14549,false positive,33,8514,16,1,57.0,1,1,management,single,tertiary,no,no,no,cellular,oct,failure,0,1,0.959

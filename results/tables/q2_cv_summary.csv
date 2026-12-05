@@ -1,0 +1,5 @@
+model,best_params,cv_macro_f1_mean,cv_macro_f1_std,refit_time_s
+Logistic Regression,"{'clf__C': 100, 'clf__class_weight': 'balanced'}",0.609988030077682,0.008923949827683747,0.04076504707336426
+Naive Bayes,"{'clf__alpha': 0.5, 'pre__num__bin__n_bins': 5}",0.664254902065538,0.013622429490150927,0.024445295333862305
+k-NN,"{'clf__n_neighbors': 3, 'clf__weights': 'uniform'}",0.6099083548709752,0.014267920275997822,0.030636072158813477
+Dummy (majority),strategy=most_frequent,0.46893255027445574,4.6999199055308696e-05,0.0024255829994217493

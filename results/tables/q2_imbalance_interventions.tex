@@ -1,0 +1,12 @@
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+model & intervention & n_train_used & accuracy & macro_f1 & recall_0 & recall_1 & precision_1 & f1_1 & pr_auc & FN & FP \\
+\midrule
+Logistic Regression & class_weight=None & 12000 & 0.8925 & 0.6066 & 0.9881 & 0.1709 & 0.6557 & 0.2712 & 0.3936 & 388 & 42 \\
+Logistic Regression & class_weight=balanced & 12000 & 0.7535 & 0.6055 & 0.7735 & 0.6026 & 0.2606 & 0.3639 & 0.3899 & 186 & 800 \\
+Naive Bayes & fit_prior=True & 12000 & 0.8712 & 0.6474 & 0.9445 & 0.3184 & 0.4319 & 0.3665 & 0.3700 & 319 & 196 \\
+Naive Bayes & fit_prior=False & 12000 & 0.7362 & 0.5941 & 0.7520 & 0.6175 & 0.2481 & 0.3539 & 0.3700 & 179 & 876 \\
+k-NN & no resampling & 12000 & 0.8805 & 0.6179 & 0.9680 & 0.2201 & 0.4769 & 0.3012 & 0.2530 & 365 & 113 \\
+k-NN & train under-sampling 1:1 & 2808 & 0.6867 & 0.5525 & 0.6990 & 0.5940 & 0.2073 & 0.3074 & 0.2253 & 190 & 1063 \\
+\bottomrule
+\end{tabular}
