@@ -1,18 +1,18 @@
 feature,type,n_missing,pct_missing,n_unique,range_or_top,n_outliers_IQR,note / decision
-age,numeric,0,0.0,77,18 .. 95,487.0,TODO
-job,categorical,288,0.64,11,blue-collar (21.7%),,TODO
-marital,categorical,0,0.0,3,married (60.2%),,TODO
-education,categorical,1857,4.11,3,secondary (53.5%),,TODO
-default,categorical,0,0.0,2,no (98.2%),,TODO
-balance,numeric,0,0.0,7168,-8019 .. 102127,4729.0,TODO
-housing,categorical,0,0.0,2,yes (55.6%),,TODO
-loan,categorical,0,0.0,2,no (84.0%),,TODO
-contact,categorical,13020,28.8,2,cellular (91.0%),,TODO
-day,numeric,0,0.0,31,1 .. 31,0.0,TODO
-month,categorical,0,0.0,12,may (30.4%),,TODO
+age,numeric,0,0.0,77,18 .. 95,487.0,"Numeric, no missing values; kept and standardised"
+job,categorical,288,0.64,11,blue-collar (21.7%),,"0.6% 'unknown' converted to NaN, then filled with a 'missing' category; one-hot encoded"
+marital,categorical,0,0.0,3,married (60.2%),,No missing values; kept and one-hot encoded
+education,categorical,1857,4.11,3,secondary (53.5%),,"4.1% 'unknown' converted to NaN, then 'missing' category; one-hot encoded"
+default,categorical,0,0.0,2,no (98.2%),,"98% 'no', almost constant so little information; kept and one-hot encoded"
+balance,numeric,0,0.0,7168,-8019 .. 102127,4729.0,"Very wide range (-8019 to 102127) with many extreme values; kept, median-imputed if needed and standardised"
+housing,categorical,0,0.0,2,yes (55.6%),,No missing values; kept and one-hot encoded
+loan,categorical,0,0.0,2,no (84.0%),,No missing values; kept and one-hot encoded
+contact,categorical,13020,28.8,2,cellular (91.0%),,"28.8% 'unknown' converted to NaN, then 'missing' category; one-hot encoded"
+day,numeric,0,0.0,31,1 .. 31,0.0,"Day of month, no missing values; kept and standardised"
+month,categorical,0,0.0,12,may (30.4%),,No missing values; kept and one-hot encoded
 duration,numeric,0,0.0,1573,0 .. 4918,3235.0,Known only after the call (target proxy) -> excluded from features
-campaign,numeric,0,0.0,48,1 .. 63,3064.0,TODO
-pdays,numeric,36954,81.74,558,1 .. 871,49.0,-1 = sentinel for 'never contacted' -> recoded to NaN + flag prev_contacted
-previous,numeric,0,0.0,41,0 .. 275,8257.0,TODO
-poutcome,categorical,36959,81.75,3,failure (59.4%),,TODO
-y,target,0,0.0,2,0 (88.3%),,TODO
+campaign,numeric,0,0.0,48,1 .. 63,3064.0,Strongly right-skewed (max 63); kept and standardised
+pdays,numeric,36954,81.74,558,1 .. 871,49.0,-1 = sentinel for 'never contacted' -> recoded to NaN + flag prev_contacted; median-imputed
+previous,numeric,0,0.0,41,0 .. 275,8257.0,"Mostly zeros; IQR rule flags every non-zero value as an outlier, so the outlier count is misleading; kept and standardised"
+poutcome,categorical,36959,81.75,3,failure (59.4%),,"81.8% 'unknown' (mostly never contacted before, overlaps with pdays and prev_contacted); converted to NaN, then 'missing' category; one-hot encoded"
+y,target,0,0.0,2,0 (88.3%),,"Target; 88.3% no / 11.7% yes (imbalanced), so splits are stratified and F1/PR-AUC are used alongside accuracy"
