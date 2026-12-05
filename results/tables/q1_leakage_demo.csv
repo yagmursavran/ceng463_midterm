@@ -1,0 +1,7 @@
+demo,procedure,cv_roc_auc_mean,cv_roc_auc_std
+"A: noise-only features, feature selection",VALID (selection inside CV),0.5053592338910821,0.06246129890520873
+"A: noise-only features, feature selection",INVALID (selection on all rows),0.7821705305370938,0.01904299649297804
+"B: real features + noise, full pipeline",VALID (all steps inside CV),0.7560420621913767,0.018207934593599873
+"B: real features + noise, full pipeline",INVALID (all steps fitted before CV),0.7534161232453652,0.018373231308876477
+C: 'duration' predictor,VALID feature set (duration excluded),0.7675976756610015,0.01972201164088114
+C: 'duration' predictor,INVALID feature set (duration included),0.9024298022844537,0.008328927068398544

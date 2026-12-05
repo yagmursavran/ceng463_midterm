@@ -1,0 +1,12 @@
+\begin{tabular}{llrr}
+\toprule
+demo & procedure & cv_roc_auc_mean & cv_roc_auc_std \\
+\midrule
+A: noise-only features, feature selection & VALID (selection inside CV) & 0.5054 & 0.0625 \\
+A: noise-only features, feature selection & INVALID (selection on all rows) & 0.7822 & 0.0190 \\
+B: real features + noise, full pipeline & VALID (all steps inside CV) & 0.7560 & 0.0182 \\
+B: real features + noise, full pipeline & INVALID (all steps fitted before CV) & 0.7534 & 0.0184 \\
+C: 'duration' predictor & VALID feature set (duration excluded) & 0.7676 & 0.0197 \\
+C: 'duration' predictor & INVALID feature set (duration included) & 0.9024 & 0.0083 \\
+\bottomrule
+\end{tabular}

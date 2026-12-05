@@ -1,0 +1,23 @@
+\begin{tabular}{llrrrlrl}
+\toprule
+feature & type & n_missing & pct_missing & n_unique & range_or_top & n_outliers_IQR & note / decision \\
+\midrule
+age & numeric & 0 & 0.0000 & 77 & 18 .. 95 & 487.0000 & TODO \\
+job & categorical & 288 & 0.6400 & 11 & blue-collar (21.7%) & NaN & TODO \\
+marital & categorical & 0 & 0.0000 & 3 & married (60.2%) & NaN & TODO \\
+education & categorical & 1857 & 4.1100 & 3 & secondary (53.5%) & NaN & TODO \\
+default & categorical & 0 & 0.0000 & 2 & no (98.2%) & NaN & TODO \\
+balance & numeric & 0 & 0.0000 & 7168 & -8019 .. 102127 & 4729.0000 & TODO \\
+housing & categorical & 0 & 0.0000 & 2 & yes (55.6%) & NaN & TODO \\
+loan & categorical & 0 & 0.0000 & 2 & no (84.0%) & NaN & TODO \\
+contact & categorical & 13020 & 28.8000 & 2 & cellular (91.0%) & NaN & TODO \\
+day & numeric & 0 & 0.0000 & 31 & 1 .. 31 & 0.0000 & TODO \\
+month & categorical & 0 & 0.0000 & 12 & may (30.4%) & NaN & TODO \\
+duration & numeric & 0 & 0.0000 & 1573 & 0 .. 4918 & 3235.0000 & Known only after the call (target proxy) -> excluded from features \\
+campaign & numeric & 0 & 0.0000 & 48 & 1 .. 63 & 3064.0000 & TODO \\
+pdays & numeric & 36954 & 81.7400 & 558 & 1 .. 871 & 49.0000 & -1 = sentinel for 'never contacted' -> recoded to NaN + flag prev_contacted \\
+previous & numeric & 0 & 0.0000 & 41 & 0 .. 275 & 8257.0000 & TODO \\
+poutcome & categorical & 36959 & 81.7500 & 3 & failure (59.4%) & NaN & TODO \\
+y & target & 0 & 0.0000 & 2 & 0 (88.3%) & NaN & TODO \\
+\bottomrule
+\end{tabular}

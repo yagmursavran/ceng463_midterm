@@ -1,0 +1,4 @@
+split,n,n_positive,positive_rate_%
+train,12000,1404,11.7
+val,4000,468,11.7
+test,4000,468,11.7
