@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrr}
+\toprule
+model & train_RMSE_usd & val_MAE_usd & val_RMSE_usd & val_R2 \\
+\midrule
+Dummy (mean) & 115446.4330 & 91422.5470 & 115744.9280 & -0.0000 \\
+OLS & 71816.7590 & 52812.7530 & 72668.6490 & 0.6060 \\
+Ridge & 71816.7590 & 52812.7530 & 72668.6480 & 0.6060 \\
+Lasso & 72161.2640 & 53140.5330 & 72821.6260 & 0.6040 \\
+Decision Tree & 49680.0410 & 40524.7660 & 60595.5350 & 0.7260 \\
+Polynomial Ridge & 67839.1130 & 49674.5030 & 68665.3930 & 0.6480 \\
+\bottomrule
+\end{tabular}

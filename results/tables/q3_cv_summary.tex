@@ -1,0 +1,12 @@
+\begin{tabular}{llrrr}
+\toprule
+model & best_params & cv_rmse_usd_mean & cv_rmse_usd_std & refit_time_s \\
+\midrule
+Dummy (mean) & - & 115448.5368 & 2015.0984 & 0.0058 \\
+OLS & - & 74337.3717 & 4662.4885 & 0.0068 \\
+Ridge & {'model__alpha': np.float64(0.001)} & 74337.3718 & 4662.4902 & 0.0079 \\
+Lasso & {'model__alpha': np.float64(0.01)} & 74145.1292 & 3828.7737 & 0.0080 \\
+Decision Tree & {'model__max_depth': 20, 'model__min_samples_leaf': 20} & 62357.4863 & 1722.2797 & 0.0442 \\
+Polynomial Ridge & {'model__alpha': np.float64(316.22776601683796), 'poly__degree': 2} & 70672.0347 & 3019.6386 & 0.0131 \\
+\bottomrule
+\end{tabular}

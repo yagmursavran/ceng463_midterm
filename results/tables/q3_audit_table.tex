@@ -1,0 +1,15 @@
+\begin{tabular}{lllrrrrrrrll}
+\toprule
+variable & role & meaning & n_missing & n_unique & min & median & max & skewness & n_outliers_IQR & note & decision \\
+\midrule
+MedInc & feature & median income in the block group (10,000 USD) & 0 & 12928 & 0.4999 & 3.5348 & 15.0001 & 1.6500 & 681 & skewness 1.65; max is 4.2x the median & kept, no row removed; standardised inside the pipeline \\
+HouseAge & feature & median house age (years) & 0 & 52 & 1.0000 & 29.0000 & 52.0000 & 0.0600 & 0 & censored: 1273 block groups sit at the maximum (52 years); skewness 0.06; max is 1.8x the median & kept, no row removed; standardised inside the pipeline \\
+AveRooms & feature & average number of rooms per household & 0 & 19392 & 0.8462 & 5.2291 & 141.9091 & 20.7000 & 511 & skewness 20.70; max is 27.1x the median & kept, no row removed; standardised inside the pipeline \\
+AveBedrms & feature & average number of bedrooms per household & 0 & 14233 & 0.3333 & 1.0488 & 34.0667 & 31.3200 & 1424 & skewness 31.32; max is 32.5x the median & kept, no row removed; standardised inside the pipeline \\
+Population & feature & block-group population & 0 & 3888 & 3.0000 & 1166.0000 & 35682.0000 & 4.9400 & 1196 & skewness 4.94; max is 30.6x the median & kept, no row removed; standardised inside the pipeline \\
+AveOccup & feature & average number of household members & 0 & 18841 & 0.6923 & 2.8181 & 1243.3333 & 97.6400 & 711 & skewness 97.64; max is 441.2x the median & kept, no row removed; standardised inside the pipeline \\
+Latitude & feature & block-group latitude & 0 & 862 & 32.5400 & 34.2600 & 41.9500 & 0.4700 & 0 & skewness 0.47; max is 1.2x the median & kept, no row removed; standardised inside the pipeline \\
+Longitude & feature & block-group longitude & 0 & 844 & -124.3500 & -118.4900 & -114.3100 & -0.3000 & 0 & skewness -0.30; max is 1.0x the median & kept, no row removed; standardised inside the pipeline \\
+MedHouseVal & target & median house value (100,000 USD) & 0 & 3842 & 0.1500 & 1.7970 & 5.0000 & 0.9800 & 1071 & censored: 965 block groups sit at the maximum (500,001 USD); skewness 0.98; max is 2.8x the median & kept, no row removed \\
+\bottomrule
+\end{tabular}

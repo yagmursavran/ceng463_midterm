@@ -1,0 +1,12 @@
+group_by,value,n,mean_residual_usd,RMSE_usd,MAE_usd
+target at cap,no,3927,-5398.0,57386.0,39140.0
+target at cap,yes,201,67582.0,105212.0,67582.0
+HouseAge at cap,no,3873,-2315.0,59091.0,39606.0
+HouseAge at cap,yes,255,5308.0,80046.0,54485.0
+AveOccup above IQR fence,no,4003,-2013.0,60543.0,40814.0
+AveOccup above IQR fence,yes,125,3548.0,62270.0,31274.0
+predicted-value quintile,Q1 (lowest),835,2719.0,30898.0,18993.0
+predicted-value quintile,Q2,817,2168.0,42894.0,27809.0
+predicted-value quintile,Q3,831,2141.0,56954.0,39881.0
+predicted-value quintile,Q4,824,-5077.0,69978.0,51880.0
+predicted-value quintile,Q5 (highest),821,-11268.0,86383.0,64332.0
