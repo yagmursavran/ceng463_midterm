@@ -1,0 +1,15 @@
+\begin{tabular}{llrrrr}
+\toprule
+model & noise_feature & builtin_share & builtin_rank_of_18 & perm_roc_auc_drop & perm_rank_of_18 \\
+\midrule
+Decision Tree & noise_num & 0.1348 & 2.0000 & -0.0096 & 18.0000 \\
+Decision Tree & noise_cat & 0.0247 & 11.0000 & -0.0019 & 16.0000 \\
+Decision Tree & (sum of both noise columns) & 0.1595 & NaN & NaN & NaN \\
+Random Forest & noise_num & 0.0833 & 4.0000 & -0.0029 & 18.0000 \\
+Random Forest & noise_cat & 0.0739 & 8.0000 & -0.0013 & 16.0000 \\
+Random Forest & (sum of both noise columns) & 0.1573 & NaN & NaN & NaN \\
+Gradient Boosting & noise_num & 0.1571 & 1.0000 & -0.0064 & 18.0000 \\
+Gradient Boosting & noise_cat & 0.0964 & 5.0000 & -0.0009 & 17.0000 \\
+Gradient Boosting & (sum of both noise columns) & 0.2535 & NaN & NaN & NaN \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,4 @@
+model,ensemble_macro_f1,ensemble_roc_auc,mean_single_tree_macro_f1,mean_single_tree_roc_auc,mean_pairwise_tree_correlation
+Bagging (max_features=1.0),0.6944558070856321,0.7855256216666182,0.5838333646908956,0.668223047400567,0.3151200260619984
+Random forest (max_features='sqrt'),0.6902938228813529,0.781752427137478,0.5655271826160403,0.679809014165965,0.3159224064696869
+Single tree (same depth / leaf),0.581091800318935,0.6597467234853984,,,

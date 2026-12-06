@@ -1,0 +1,10 @@
+model,noise_feature,builtin_share,builtin_rank_of_18,perm_roc_auc_drop,perm_rank_of_18
+Decision Tree,noise_num,0.1348084280516148,2.0,-0.009627514253080472,18.0
+Decision Tree,noise_cat,0.02472298667617823,11.0,-0.0019081644258596819,16.0
+Decision Tree,(sum of both noise columns),0.15953141472779303,,,
+Random Forest,noise_num,0.08331104683643238,4.0,-0.002908269690546095,18.0
+Random Forest,noise_cat,0.07394570639554332,8.0,-0.0012948766346275397,16.0
+Random Forest,(sum of both noise columns),0.1572567532319757,,,
+Gradient Boosting,noise_num,0.1570978448349954,1.0,-0.006434515685648223,18.0
+Gradient Boosting,noise_cat,0.09638593197048916,5.0,-0.0009136853771621656,17.0
+Gradient Boosting,(sum of both noise columns),0.25348377680548456,,,

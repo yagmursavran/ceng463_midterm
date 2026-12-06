@@ -1,0 +1,10 @@
+\begin{tabular}{lrrll}
+\toprule
+model & spearman_builtin_vs_perm_auc & spearman_builtin_vs_perm_macro_f1 & top3_builtin & top3_permutation_auc \\
+\midrule
+Decision Tree & 0.7644 & 0.6170 & poutcome, month, balance & month, contact, housing \\
+Random Forest & 0.7029 & 0.6118 & month, balance, age & month, contact, housing \\
+AdaBoost & 0.8233 & 0.7526 & poutcome, month, balance & contact, month, poutcome \\
+Gradient Boosting & 0.7353 & 0.3706 & balance, month, age & month, contact, day \\
+\bottomrule
+\end{tabular}

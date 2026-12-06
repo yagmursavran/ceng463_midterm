@@ -1,0 +1,86 @@
+\begin{tabular}{llrrrrr}
+\toprule
+model & feature & builtin_importance & perm_macro_f1_drop & perm_macro_f1_std & perm_roc_auc_drop & perm_roc_auc_std \\
+\midrule
+Decision Tree & age & 0.0856 & 0.0076 & 0.0029 & 0.0058 & 0.0065 \\
+Decision Tree & balance & 0.1411 & -0.0001 & 0.0045 & 0.0150 & 0.0037 \\
+Decision Tree & day & 0.1324 & 0.0043 & 0.0050 & 0.0275 & 0.0053 \\
+Decision Tree & campaign & 0.0354 & 0.0124 & 0.0033 & 0.0079 & 0.0026 \\
+Decision Tree & pdays & 0.0388 & 0.0244 & 0.0020 & 0.0070 & 0.0024 \\
+Decision Tree & previous & 0.0103 & -0.0026 & 0.0016 & -0.0015 & 0.0010 \\
+Decision Tree & prev_contacted & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 \\
+Decision Tree & job & 0.0319 & -0.0004 & 0.0012 & -0.0028 & 0.0033 \\
+Decision Tree & marital & 0.0259 & -0.0032 & 0.0037 & 0.0039 & 0.0031 \\
+Decision Tree & education & 0.0260 & -0.0030 & 0.0016 & -0.0037 & 0.0023 \\
+Decision Tree & default & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 \\
+Decision Tree & housing & 0.0391 & 0.0076 & 0.0064 & 0.0409 & 0.0059 \\
+Decision Tree & loan & 0.0027 & 0.0000 & 0.0000 & -0.0000 & 0.0024 \\
+Decision Tree & contact & 0.0744 & 0.0431 & 0.0061 & 0.0479 & 0.0088 \\
+Decision Tree & month & 0.1436 & 0.0805 & 0.0037 & 0.1134 & 0.0068 \\
+Decision Tree & poutcome & 0.2127 & 0.0523 & 0.0038 & 0.0288 & 0.0028 \\
+Random Forest & age & 0.1081 & 0.0064 & 0.0025 & 0.0034 & 0.0025 \\
+Random Forest & balance & 0.1223 & 0.0079 & 0.0042 & 0.0112 & 0.0031 \\
+Random Forest & day & 0.0962 & 0.0103 & 0.0024 & 0.0159 & 0.0011 \\
+Random Forest & campaign & 0.0529 & 0.0028 & 0.0028 & 0.0023 & 0.0018 \\
+Random Forest & pdays & 0.0518 & 0.0001 & 0.0011 & 0.0039 & 0.0020 \\
+Random Forest & previous & 0.0232 & -0.0013 & 0.0018 & -0.0001 & 0.0017 \\
+Random Forest & prev_contacted & 0.0147 & -0.0014 & 0.0009 & 0.0015 & 0.0024 \\
+Random Forest & job & 0.0712 & -0.0024 & 0.0030 & 0.0016 & 0.0013 \\
+Random Forest & marital & 0.0403 & 0.0001 & 0.0044 & 0.0101 & 0.0036 \\
+Random Forest & education & 0.0403 & -0.0024 & 0.0029 & 0.0009 & 0.0036 \\
+Random Forest & default & 0.0022 & -0.0001 & 0.0001 & -0.0003 & 0.0002 \\
+Random Forest & housing & 0.0568 & 0.0325 & 0.0060 & 0.0213 & 0.0039 \\
+Random Forest & loan & 0.0227 & 0.0094 & 0.0018 & 0.0054 & 0.0020 \\
+Random Forest & contact & 0.0837 & 0.0574 & 0.0045 & 0.0589 & 0.0049 \\
+Random Forest & month & 0.1244 & 0.0632 & 0.0068 & 0.0617 & 0.0033 \\
+Random Forest & poutcome & 0.0891 & 0.0194 & 0.0028 & 0.0180 & 0.0042 \\
+AdaBoost & age & 0.0424 & 0.0089 & 0.0028 & 0.0064 & 0.0031 \\
+AdaBoost & balance & 0.1283 & 0.0098 & 0.0035 & 0.0148 & 0.0032 \\
+AdaBoost & day & 0.1255 & 0.0068 & 0.0019 & 0.0172 & 0.0034 \\
+AdaBoost & campaign & 0.0643 & 0.0031 & 0.0037 & 0.0078 & 0.0017 \\
+AdaBoost & pdays & 0.1036 & 0.0054 & 0.0032 & 0.0095 & 0.0029 \\
+AdaBoost & previous & 0.0379 & 0.0032 & 0.0017 & 0.0004 & 0.0010 \\
+AdaBoost & prev_contacted & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 \\
+AdaBoost & job & 0.0462 & 0.0009 & 0.0020 & 0.0009 & 0.0009 \\
+AdaBoost & marital & 0.0188 & -0.0022 & 0.0029 & 0.0074 & 0.0023 \\
+AdaBoost & education & 0.0030 & -0.0016 & 0.0009 & 0.0011 & 0.0006 \\
+AdaBoost & default & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 \\
+AdaBoost & housing & 0.0387 & 0.0142 & 0.0031 & 0.0098 & 0.0033 \\
+AdaBoost & loan & 0.0067 & 0.0033 & 0.0020 & 0.0021 & 0.0014 \\
+AdaBoost & contact & 0.0602 & 0.0070 & 0.0035 & 0.0535 & 0.0081 \\
+AdaBoost & month & 0.1537 & 0.0163 & 0.0045 & 0.0459 & 0.0035 \\
+AdaBoost & poutcome & 0.1707 & 0.0973 & 0.0039 & 0.0214 & 0.0036 \\
+Gradient Boosting & age & 0.1275 & 0.0008 & 0.0043 & 0.0082 & 0.0038 \\
+Gradient Boosting & balance & 0.1927 & -0.0060 & 0.0077 & 0.0136 & 0.0050 \\
+Gradient Boosting & day & 0.0961 & 0.0318 & 0.0058 & 0.0479 & 0.0048 \\
+Gradient Boosting & campaign & 0.0330 & 0.0008 & 0.0061 & 0.0116 & 0.0026 \\
+Gradient Boosting & pdays & 0.0742 & 0.0140 & 0.0042 & 0.0118 & 0.0034 \\
+Gradient Boosting & previous & 0.0225 & 0.0033 & 0.0022 & 0.0017 & 0.0012 \\
+Gradient Boosting & prev_contacted & 0.0007 & 0.0006 & 0.0008 & 0.0001 & 0.0002 \\
+Gradient Boosting & job & 0.0752 & 0.0078 & 0.0041 & 0.0120 & 0.0053 \\
+Gradient Boosting & marital & 0.0312 & 0.0055 & 0.0038 & 0.0061 & 0.0019 \\
+Gradient Boosting & education & 0.0303 & 0.0100 & 0.0041 & 0.0077 & 0.0034 \\
+Gradient Boosting & default & 0.0012 & 0.0007 & 0.0006 & 0.0013 & 0.0006 \\
+Gradient Boosting & housing & 0.0215 & 0.0013 & 0.0046 & 0.0126 & 0.0026 \\
+Gradient Boosting & loan & 0.0065 & 0.0009 & 0.0034 & 0.0039 & 0.0014 \\
+Gradient Boosting & contact & 0.0329 & 0.0214 & 0.0038 & 0.0491 & 0.0043 \\
+Gradient Boosting & month & 0.1451 & 0.0594 & 0.0043 & 0.0916 & 0.0067 \\
+Gradient Boosting & poutcome & 0.1092 & 0.0425 & 0.0039 & 0.0232 & 0.0011 \\
+Naive Bayes (Q2 reference) & age & NaN & 0.0029 & 0.0023 & 0.0002 & 0.0011 \\
+Naive Bayes (Q2 reference) & balance & NaN & 0.0003 & 0.0029 & 0.0117 & 0.0020 \\
+Naive Bayes (Q2 reference) & day & NaN & 0.0047 & 0.0018 & 0.0017 & 0.0007 \\
+Naive Bayes (Q2 reference) & campaign & NaN & 0.0034 & 0.0033 & 0.0044 & 0.0016 \\
+Naive Bayes (Q2 reference) & pdays & NaN & -0.0098 & 0.0035 & -0.0034 & 0.0020 \\
+Naive Bayes (Q2 reference) & previous & NaN & 0.0000 & 0.0000 & 0.0000 & 0.0000 \\
+Naive Bayes (Q2 reference) & prev_contacted & NaN & 0.0000 & 0.0000 & 0.0000 & 0.0000 \\
+Naive Bayes (Q2 reference) & job & NaN & 0.0120 & 0.0034 & 0.0059 & 0.0024 \\
+Naive Bayes (Q2 reference) & marital & NaN & -0.0025 & 0.0036 & 0.0034 & 0.0008 \\
+Naive Bayes (Q2 reference) & education & NaN & -0.0005 & 0.0032 & 0.0019 & 0.0015 \\
+Naive Bayes (Q2 reference) & default & NaN & 0.0001 & 0.0006 & 0.0003 & 0.0008 \\
+Naive Bayes (Q2 reference) & housing & NaN & 0.0143 & 0.0029 & 0.0082 & 0.0026 \\
+Naive Bayes (Q2 reference) & loan & NaN & 0.0054 & 0.0018 & 0.0034 & 0.0019 \\
+Naive Bayes (Q2 reference) & contact & NaN & 0.0090 & 0.0039 & 0.0245 & 0.0051 \\
+Naive Bayes (Q2 reference) & month & NaN & 0.0223 & 0.0064 & 0.0283 & 0.0034 \\
+Naive Bayes (Q2 reference) & poutcome & NaN & 0.0260 & 0.0038 & 0.0097 & 0.0045 \\
+\bottomrule
+\end{tabular}

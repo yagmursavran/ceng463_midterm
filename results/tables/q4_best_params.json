@@ -1,0 +1,50 @@
+{
+  "cv": "StratifiedKFold(5, shuffle=True, random_state=42) on the train split",
+  "selection_metric": "f1_macro",
+  "decision_tree": {
+    "clf__ccp_alpha": 0.0,
+    "clf__class_weight": null,
+    "clf__criterion": "entropy",
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 20
+  },
+  "random_forest": {
+    "clf__class_weight": "balanced_subsample",
+    "clf__max_depth": null,
+    "clf__max_features": "sqrt",
+    "clf__min_samples_leaf": 5,
+    "n_estimators_in_search": 150
+  },
+  "boosting": {
+    "AdaBoost": {
+      "depth": 2,
+      "learning_rate": 1.0,
+      "n_estimators": 400,
+      "cv_macro_f1": 0.6195275561341702,
+      "cv_std": 0.018168336697374447
+    },
+    "Gradient Boosting": {
+      "depth": 5,
+      "learning_rate": 0.3,
+      "n_estimators": 400,
+      "cv_macro_f1": 0.6420992297456296,
+      "cv_std": 0.014914083567989237
+    }
+  },
+  "reference": {
+    "Naive Bayes": {
+      "clf__alpha": 0.5,
+      "pre__num__bin__n_bins": 5
+    }
+  },
+  "boosting_checkpoints": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200,
+    300,
+    400
+  ]
+}

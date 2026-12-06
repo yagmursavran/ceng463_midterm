@@ -1,0 +1,5 @@
+model,spearman_builtin_vs_perm_auc,spearman_builtin_vs_perm_macro_f1,top3_builtin,top3_permutation_auc
+Decision Tree,0.764359351988218,0.6169756819182588,"poutcome, month, balance","month, contact, housing"
+Random Forest,0.7029411764705883,0.611764705882353,"month, balance, age","month, contact, housing"
+AdaBoost,0.8232695139911634,0.7525773195876287,"poutcome, month, balance","contact, month, poutcome"
+Gradient Boosting,0.7352941176470589,0.37058823529411766,"balance, month, age","month, contact, day"

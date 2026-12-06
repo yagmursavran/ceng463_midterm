@@ -1,0 +1,9 @@
+leaf_id,path,predicted_class,n_train,train_share_yes,n_val,val_share_yes
+3,poutcome != 'success'  AND  contact != 'missing'  AND  housing != 'no',no,4068,0.08652900688298919,1360,0.08823529411764706
+4,poutcome != 'success'  AND  contact != 'missing'  AND  housing == 'no',yes,4045,0.1626699629171817,1374,0.15502183406113537
+6,poutcome != 'success'  AND  contact == 'missing'  AND  month != 'may',no,1348,0.05489614243323442,434,0.06682027649769585
+7,poutcome != 'success'  AND  contact == 'missing'  AND  month == 'may',no,2135,0.02857142857142857,704,0.03125
+10,poutcome == 'success'  AND  housing != 'yes'  AND  day <= 4.50,yes,50,0.54,21,0.8095238095238095
+11,poutcome == 'success'  AND  housing != 'yes'  AND  day > 4.50,yes,226,0.7389380530973452,77,0.6623376623376623
+13,poutcome == 'success'  AND  housing == 'yes'  AND  pdays <= 187.50,yes,72,0.6111111111111112,21,0.5714285714285714
+14,poutcome == 'success'  AND  housing == 'yes'  AND  pdays > 187.50,yes,56,0.375,9,0.4444444444444444

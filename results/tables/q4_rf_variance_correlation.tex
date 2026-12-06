@@ -1,0 +1,9 @@
+\begin{tabular}{lrrrrr}
+\toprule
+model & ensemble_macro_f1 & ensemble_roc_auc & mean_single_tree_macro_f1 & mean_single_tree_roc_auc & mean_pairwise_tree_correlation \\
+\midrule
+Bagging (max_features=1.0) & 0.6945 & 0.7855 & 0.5838 & 0.6682 & 0.3151 \\
+Random forest (max_features='sqrt') & 0.6903 & 0.7818 & 0.5655 & 0.6798 & 0.3159 \\
+Single tree (same depth / leaf) & 0.5811 & 0.6597 & NaN & NaN & NaN \\
+\bottomrule
+\end{tabular}

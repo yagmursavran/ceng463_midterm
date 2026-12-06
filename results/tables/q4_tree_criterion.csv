@@ -1,0 +1,3 @@
+criterion,mean_cv_macro_f1_over_grid,best_cv_macro_f1,cv_std,best_params,val_accuracy,val_macro_f1,val_roc_auc
+gini,0.6013053259323716,0.637965974821443,0.01620898112681987,"{'ccp_alpha': 0.0, 'class_weight': None, 'max_depth': None, 'min_samples_leaf': 20}",0.886,0.623482784245727,0.7237452328406462
+entropy,0.5981336342115987,0.6396269810171127,0.009946292942267,"{'ccp_alpha': 0.0, 'class_weight': None, 'max_depth': None, 'min_samples_leaf': 20}",0.883,0.6218963996134941,0.7267888341996496

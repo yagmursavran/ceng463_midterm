@@ -1,0 +1,14 @@
+\begin{tabular}{rllrrrr}
+\toprule
+leaf_id & path & predicted_class & n_train & train_share_yes & n_val & val_share_yes \\
+\midrule
+3 & poutcome != 'success'  AND  contact != 'missing'  AND  housing != 'no' & no & 4068 & 0.0865 & 1360 & 0.0882 \\
+4 & poutcome != 'success'  AND  contact != 'missing'  AND  housing == 'no' & yes & 4045 & 0.1627 & 1374 & 0.1550 \\
+6 & poutcome != 'success'  AND  contact == 'missing'  AND  month != 'may' & no & 1348 & 0.0549 & 434 & 0.0668 \\
+7 & poutcome != 'success'  AND  contact == 'missing'  AND  month == 'may' & no & 2135 & 0.0286 & 704 & 0.0312 \\
+10 & poutcome == 'success'  AND  housing != 'yes'  AND  day <= 4.50 & yes & 50 & 0.5400 & 21 & 0.8095 \\
+11 & poutcome == 'success'  AND  housing != 'yes'  AND  day > 4.50 & yes & 226 & 0.7389 & 77 & 0.6623 \\
+13 & poutcome == 'success'  AND  housing == 'yes'  AND  pdays <= 187.50 & yes & 72 & 0.6111 & 21 & 0.5714 \\
+14 & poutcome == 'success'  AND  housing == 'yes'  AND  pdays > 187.50 & yes & 56 & 0.3750 & 9 & 0.4444 \\
+\bottomrule
+\end{tabular}
