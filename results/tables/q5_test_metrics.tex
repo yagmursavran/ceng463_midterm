@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrrrrrrrrr}
+\toprule
+model & accuracy & macro_f1 & precision_1 & recall_1 & roc_auc & pr_auc & TN & FP & FN & TP & macro_f1_ci_low & macro_f1_ci_high & val_macro_f1 & selected \\
+\midrule
+Logistic Regression & 0.7470 & 0.6028 & 0.2576 & 0.6175 & 0.7572 & 0.3810 & 2699 & 833 & 179 & 289 & 0.5850 & 0.6203 & 0.6055 & False \\
+Naive Bayes & 0.8738 & 0.6587 & 0.4482 & 0.3419 & 0.7531 & 0.3636 & 3335 & 197 & 308 & 160 & 0.6350 & 0.6811 & 0.6474 & True \\
+Decision Tree & 0.8862 & 0.6348 & 0.5305 & 0.2415 & 0.7383 & 0.3480 & 3432 & 100 & 355 & 113 & 0.6089 & 0.6589 & 0.6219 & False \\
+Random Forest & 0.8585 & 0.6898 & 0.4158 & 0.5171 & 0.7929 & 0.4184 & 3192 & 340 & 226 & 242 & 0.6688 & 0.7098 & 0.6903 & False \\
+AdaBoost & 0.8892 & 0.6039 & 0.5912 & 0.1731 & 0.7819 & 0.3996 & 3476 & 56 & 387 & 81 & 0.5802 & 0.6281 & 0.6262 & False \\
+Gradient Boosting & 0.8742 & 0.6423 & 0.4437 & 0.2949 & 0.7493 & 0.3277 & 3359 & 173 & 330 & 138 & 0.6191 & 0.6646 & 0.6385 & False \\
+\bottomrule
+\end{tabular}

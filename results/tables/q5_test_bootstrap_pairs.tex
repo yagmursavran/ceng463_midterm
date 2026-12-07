@@ -1,0 +1,11 @@
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+sample & model_A & model_B & observed_diff & ci_low & ci_high & boot_se & share_A_better & zero_inside_ci & n & B \\
+\midrule
+test (n=4000) & Naive Bayes & Logistic Regression & 0.0559 & 0.0346 & 0.0768 & 0.0108 & 1.0000 & False & 4000 & 2000 \\
+test (n=4000) & Naive Bayes & Decision Tree & 0.0239 & 0.0004 & 0.0475 & 0.0122 & 0.9760 & False & 4000 & 2000 \\
+test (n=4000) & Naive Bayes & Random Forest & -0.0310 & -0.0508 & -0.0117 & 0.0099 & 0.0010 & False & 4000 & 2000 \\
+test (n=4000) & Naive Bayes & AdaBoost & 0.0548 & 0.0330 & 0.0767 & 0.0114 & 1.0000 & False & 4000 & 2000 \\
+test (n=4000) & Naive Bayes & Gradient Boosting & 0.0164 & -0.0069 & 0.0385 & 0.0118 & 0.9135 & True & 4000 & 2000 \\
+\bottomrule
+\end{tabular}

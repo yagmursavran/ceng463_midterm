@@ -1,0 +1,12 @@
+,value
+customers in the study (subsample of the original data),20000
+validation customers / validation positives,4000 / 468
+number of candidates compared,6
+"split: one fixed random stratified split, seed",42
+bootstrap resamples B,2000
+median width of the 95% CI of the validation Macro-F1 differences,0.047152827855378436
+median width of the 95% CI of the out-of-fold Macro-F1 differences,0.024607426414301775
+largest CV std of Macro-F1 across candidates,0.018168336697374447
+"corruption scenarios (synthetic, applied to validation features only)","missing values, numeric noise"
+criterion scores that are ordinal / rule-based (not measured),"interpretability, implementation complexity"
+times measured on,"one machine, one thread"

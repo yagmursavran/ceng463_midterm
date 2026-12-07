@@ -1,0 +1,16 @@
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+sample & model_A & model_B & observed_diff & ci_low & ci_high & boot_se & share_A_better & zero_inside_ci & n & B \\
+\midrule
+validation (n=4000) & Random Forest & Logistic Regression & 0.0848 & 0.0686 & 0.1007 & 0.0084 & 1.0000 & False & 4000 & 2000 \\
+validation (n=4000) & Random Forest & Naive Bayes & 0.0429 & 0.0245 & 0.0617 & 0.0095 & 1.0000 & False & 4000 & 2000 \\
+validation (n=4000) & Random Forest & Decision Tree & 0.0684 & 0.0433 & 0.0936 & 0.0124 & 1.0000 & False & 4000 & 2000 \\
+validation (n=4000) & Random Forest & AdaBoost & 0.0641 & 0.0396 & 0.0884 & 0.0123 & 1.0000 & False & 4000 & 2000 \\
+validation (n=4000) & Random Forest & Gradient Boosting & 0.0518 & 0.0287 & 0.0758 & 0.0121 & 1.0000 & False & 4000 & 2000 \\
+out-of-fold (n=12000) & Random Forest & Logistic Regression & 0.0753 & 0.0656 & 0.0854 & 0.0050 & 1.0000 & False & 12000 & 2000 \\
+out-of-fold (n=12000) & Random Forest & Naive Bayes & 0.0211 & 0.0108 & 0.0319 & 0.0054 & 1.0000 & False & 12000 & 2000 \\
+out-of-fold (n=12000) & Random Forest & Decision Tree & 0.0456 & 0.0324 & 0.0587 & 0.0067 & 1.0000 & False & 12000 & 2000 \\
+out-of-fold (n=12000) & Random Forest & AdaBoost & 0.0650 & 0.0521 & 0.0789 & 0.0070 & 1.0000 & False & 12000 & 2000 \\
+out-of-fold (n=12000) & Random Forest & Gradient Boosting & 0.0431 & 0.0311 & 0.0557 & 0.0063 & 1.0000 & False & 12000 & 2000 \\
+\bottomrule
+\end{tabular}

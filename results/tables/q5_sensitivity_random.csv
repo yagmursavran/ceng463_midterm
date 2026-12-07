@@ -1,0 +1,7 @@
+model,win_share_all_weights,win_share_performance_weight_ge_0.30
+Logistic Regression,0.7624,0.138718890248878
+Naive Bayes,0.2065,0.7343941248470012
+Decision Tree,0.0,0.0
+Random Forest,0.0311,0.12688698490412076
+AdaBoost,0.0,0.0
+Gradient Boosting,0.0,0.0

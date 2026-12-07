@@ -1,0 +1,12 @@
+criterion,winner,weight_from,weight_to,n_grid_points
+performance,Logistic Regression,0.0,0.30000000000000004,7
+performance,Naive Bayes,0.35000000000000003,0.55,5
+performance,Random Forest,0.6000000000000001,1.0,9
+robustness,Logistic Regression,0.35000000000000003,1.0,14
+robustness,Naive Bayes,0.0,0.30000000000000004,7
+interpretability,Logistic Regression,0.35000000000000003,1.0,14
+interpretability,Naive Bayes,0.0,0.30000000000000004,7
+cost,Logistic Regression,0.7000000000000001,1.0,7
+cost,Naive Bayes,0.0,0.65,14
+complexity,Logistic Regression,0.30000000000000004,1.0,15
+complexity,Naive Bayes,0.0,0.25,6

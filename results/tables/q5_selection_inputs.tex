@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+model & cv_macro_f1 & val_macro_f1 & performance_raw & robustness_raw_drop & interpretability_raw & fit_time_s & inference_time_s & complexity_raw \\
+\midrule
+Logistic Regression & 0.6100 & 0.6055 & 0.6077 & 0.0075 & 5 & 0.0307 & 0.0044 & 2 \\
+Naive Bayes & 0.6643 & 0.6474 & 0.6558 & 0.0259 & 4 & 0.0228 & 0.0062 & 3 \\
+Decision Tree & 0.6396 & 0.6219 & 0.6308 & 0.0542 & 3 & 0.0542 & 0.0043 & 5 \\
+Random Forest & 0.6853 & 0.6903 & 0.6878 & 0.0388 & 2 & 0.7525 & 0.0435 & 5 \\
+AdaBoost & 0.6195 & 0.6262 & 0.6229 & 0.0378 & 2 & 2.9980 & 0.0517 & 4 \\
+Gradient Boosting & 0.6421 & 0.6385 & 0.6403 & 0.0519 & 2 & 6.2834 & 0.0173 & 4 \\
+\bottomrule
+\end{tabular}
